@@ -1,4 +1,4 @@
-<img width="1365" height="1000" alt="1000106707" src="https://github.com/user-attachments/assets/b8a10fb3-d57a-4dec-bedb-68bab98fe83c" />
+<img width="1344" height="756" alt="Anattana Labs Brand Display" src="https://github.com/user-attachments/assets/867b8579-695f-4782-867d-5a666dcf0545" />
 
 
 
